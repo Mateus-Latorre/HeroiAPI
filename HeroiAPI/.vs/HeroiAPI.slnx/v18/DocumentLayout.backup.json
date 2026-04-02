@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|c:\\users\\50055487858\\desktop\\backend-3semestre\\connectplus\\heroiapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|c:\\users\\50055487858\\desktop\\backend-3semestre\\connectplus\\heroiapi\\repositories\\missaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|solutionrelative:repositories\\missaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|c:\\users\\50055487858\\desktop\\backend-3semestre\\connectplus\\heroiapi\\controllers\\equipecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|solutionrelative:controllers\\equipecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|c:\\users\\50055487858\\desktop\\backend-3semestre\\connectplus\\heroiapi\\repositories\\equiperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|solutionrelative:repositories\\equiperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|c:\\users\\50055487858\\desktop\\backend-3semestre\\connectplus\\heroiapi\\controllers\\heroicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|solutionrelative:controllers\\heroicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|c:\\users\\50055487858\\desktop\\backend-3semestre\\connectplus\\heroiapi\\controllers\\missaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|solutionrelative:controllers\\missaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|c:\\users\\50055487858\\desktop\\backend-3semestre\\connectplus\\heroiapi\\interfaces\\imissaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|solutionrelative:interfaces\\imissaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|c:\\users\\50055487858\\desktop\\backend-3semestre\\connectplus\\heroiapi\\dto\\missaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|solutionrelative:dto\\missaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|c:\\users\\50055487858\\desktop\\backend-3semestre\\connectplus\\heroiapi\\repositories\\heroirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|solutionrelative:repositories\\heroirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|c:\\users\\50055487858\\desktop\\backend-3semestre\\connectplus\\heroiapi\\dto\\heroidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|solutionrelative:dto\\heroidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|c:\\users\\50055487858\\desktop\\backend-3semestre\\connectplus\\heroiapi\\interfaces\\iheroirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|solutionrelative:interfaces\\iheroirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|c:\\users\\50055487858\\desktop\\backend-3semestre\\connectplus\\heroiapi\\dto\\equipedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|solutionrelative:dto\\equipedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|c:\\users\\50055487858\\desktop\\backend-3semestre\\connectplus\\heroiapi\\interfaces\\iequiperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|solutionrelative:interfaces\\iequiperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|c:\\users\\50055487858\\desktop\\backend-3semestre\\connectplus\\heroiapi\\bdcontextheroi\\heroicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4143D97C-238E-44B0-B15B-D017C71693F9}|HeroiAPI.csproj|solutionrelative:bdcontextheroi\\heroicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MissaoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\DTO\\MissaoDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\MissaoDTO.cs",
+              "ToolTip": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\DTO\\MissaoDTO.cs",
+              "RelativeToolTip": "DTO\\MissaoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:12:51.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MissaoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Repositories\\MissaoRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\MissaoRepository.cs",
+              "ToolTip": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Repositories\\MissaoRepository.cs",
+              "RelativeToolTip": "Repositories\\MissaoRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA3wCIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:09:04.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IMissaoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Interfaces\\IMissaoRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IMissaoRepository.cs",
+              "ToolTip": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Interfaces\\IMissaoRepository.cs",
+              "RelativeToolTip": "Interfaces\\IMissaoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:08:40.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EquipeController.cs",
+              "DocumentMoniker": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Controllers\\EquipeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EquipeController.cs",
+              "ToolTip": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Controllers\\EquipeController.cs",
+              "RelativeToolTip": "Controllers\\EquipeController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowFkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:47:44.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HeroiController.cs",
+              "DocumentMoniker": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Controllers\\HeroiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HeroiController.cs",
+              "ToolTip": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Controllers\\HeroiController.cs",
+              "RelativeToolTip": "Controllers\\HeroiController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAqwEQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:03:03.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:36:33.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HeroiRepository.cs",
+              "DocumentMoniker": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Repositories\\HeroiRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\HeroiRepository.cs",
+              "ToolTip": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Repositories\\HeroiRepository.cs",
+              "RelativeToolTip": "Repositories\\HeroiRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:59:36.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HeroiDTO.cs",
+              "DocumentMoniker": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\DTO\\HeroiDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\HeroiDTO.cs",
+              "ToolTip": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\DTO\\HeroiDTO.cs",
+              "RelativeToolTip": "DTO\\HeroiDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:02:44.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EquipeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Repositories\\EquipeRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\EquipeRepository.cs",
+              "ToolTip": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Repositories\\EquipeRepository.cs",
+              "RelativeToolTip": "Repositories\\EquipeRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:42:04.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MissaoController.cs",
+              "DocumentMoniker": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Controllers\\MissaoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MissaoController.cs",
+              "ToolTip": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Controllers\\MissaoController.cs",
+              "RelativeToolTip": "Controllers\\MissaoController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAASwEcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:13:13.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IHeroiRepository.cs",
+              "DocumentMoniker": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Interfaces\\IHeroiRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IHeroiRepository.cs",
+              "ToolTip": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Interfaces\\IHeroiRepository.cs",
+              "RelativeToolTip": "Interfaces\\IHeroiRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:59:10.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EquipeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\DTO\\EquipeDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\EquipeDTO.cs",
+              "ToolTip": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\DTO\\EquipeDTO.cs",
+              "RelativeToolTip": "DTO\\EquipeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:47:04.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IEquipeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Interfaces\\IEquipeRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IEquipeRepository.cs",
+              "ToolTip": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\Interfaces\\IEquipeRepository.cs",
+              "RelativeToolTip": "Interfaces\\IEquipeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:39:21.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HeroiContext.cs",
+              "DocumentMoniker": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\BdContextHeroi\\HeroiContext.cs",
+              "RelativeDocumentMoniker": "BdContextHeroi\\HeroiContext.cs",
+              "ToolTip": "C:\\Users\\50055487858\\Desktop\\BackEnd-3Semestre\\ConnectPlus\\HeroiAPI\\BdContextHeroi\\HeroiContext.cs",
+              "RelativeToolTip": "BdContextHeroi\\HeroiContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:36:43.892Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

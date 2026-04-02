@@ -1,0 +1,239 @@
+[
+  {
+    "ContainingType": "HeroiAPI.Controllers.EquipeController",
+    "Method": "Listar",
+    "RelativePath": "api/Equipe",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HeroiAPI.Controllers.EquipeController",
+    "Method": "Cadastrar",
+    "RelativePath": "api/Equipe",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "equipe",
+        "Type": "HeroiAPI.DTO.EquipeDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HeroiAPI.Controllers.EquipeController",
+    "Method": "BuscarPorId",
+    "RelativePath": "api/Equipe/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HeroiAPI.Controllers.EquipeController",
+    "Method": "Atulizar",
+    "RelativePath": "api/Equipe/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "equipe",
+        "Type": "HeroiAPI.DTO.EquipeDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HeroiAPI.Controllers.EquipeController",
+    "Method": "Deletar",
+    "RelativePath": "api/Equipe/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HeroiAPI.Controllers.HeroiController",
+    "Method": "Listar",
+    "RelativePath": "api/Heroi",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HeroiAPI.Controllers.HeroiController",
+    "Method": "Cadastrar",
+    "RelativePath": "api/Heroi",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "heroi",
+        "Type": "HeroiAPI.DTO.HeroiDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HeroiAPI.Controllers.HeroiController",
+    "Method": "BuscarPorId",
+    "RelativePath": "api/Heroi/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HeroiAPI.Controllers.HeroiController",
+    "Method": "Atualizar",
+    "RelativePath": "api/Heroi/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "heroi",
+        "Type": "HeroiAPI.DTO.HeroiDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HeroiAPI.Controllers.HeroiController",
+    "Method": "Deletar",
+    "RelativePath": "api/Heroi/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HeroiAPI.Controllers.MissaoController",
+    "Method": "Listar",
+    "RelativePath": "api/Missao",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HeroiAPI.Controllers.MissaoController",
+    "Method": "Cadastrar",
+    "RelativePath": "api/Missao",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "missao",
+        "Type": "HeroiAPI.DTO.MissaoDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HeroiAPI.Controllers.MissaoController",
+    "Method": "BuscarPorId",
+    "RelativePath": "api/Missao/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HeroiAPI.Controllers.MissaoController",
+    "Method": "Atualizar",
+    "RelativePath": "api/Missao/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "missao",
+        "Type": "HeroiAPI.DTO.MissaoDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HeroiAPI.Controllers.MissaoController",
+    "Method": "Deletar",
+    "RelativePath": "api/Missao/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
